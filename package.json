@@ -1,0 +1,72 @@
+{
+  "name": "@manifesto-ai/mcp",
+  "version": "1.0.0",
+  "description": "Manifesto MCP effect bridge, runtime server, and validation helpers",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./validation": {
+      "types": "./dist/validation.d.ts",
+      "import": "./dist/validation.js",
+      "require": "./dist/validation.cjs"
+    },
+    "./runtime": {
+      "types": "./dist/runtime.d.ts",
+      "import": "./dist/runtime.js",
+      "require": "./dist/runtime.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "manifesto",
+    "mcp",
+    "model-context-protocol",
+    "mel",
+    "effects"
+  ],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manifesto-ai/mcp.git"
+  },
+  "homepage": "https://github.com/manifesto-ai/mcp#readme",
+  "bugs": {
+    "url": "https://github.com/manifesto-ai/mcp/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "devDependencies": {
+    "@manifesto-ai/compiler": "3.4.0",
+    "@manifesto-ai/skills": "1.0.1",
+    "@types/node": "^24.5.2",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.2",
+    "vitest": "^4.1.4"
+  },
+  "dependencies": {
+    "@manifesto-ai/core": "2.12.0",
+    "@manifesto-ai/governance": "3.11.0",
+    "@manifesto-ai/lineage": "3.10.0",
+    "@manifesto-ai/sdk": "3.13.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  }
+}
